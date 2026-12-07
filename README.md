@@ -1,7 +1,8 @@
 ## ***Даров*** 
 
 
-![ 8dad99c822cde9b12b14d5cef81f4a2e.jpg…]()
+<img width="736" height="1308" alt="8dad99c822cde9b12b14d5cef81f4a2e" src="https://github.com/user-attachments/assets/c43acf15-0866-49f4-8832-2d124da782c9" />
+
 
 <!--
 **DETRET/DETRET** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
